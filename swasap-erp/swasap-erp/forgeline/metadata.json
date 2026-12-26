@@ -1,0 +1,6 @@
+{
+  "name": "Forging Line ERP",
+  "description": "Enterprise-grade Manufacturing ERP System for Forging Lines with real-time multi-user synchronization, complete bloom-to-finished-product traceability, and integrated AI Operations Assistant Priority Pete.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

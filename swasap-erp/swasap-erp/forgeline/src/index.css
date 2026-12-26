@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* --- BENTO GRID STYLE DESIGN SYSTEM OVERRIDES --- */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #020617 !important;
+  color: #f8fafc !important;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* App-level primary background container */
+.bg-slate-50 {
+  background-color: #020617 !important;
+}
+.bg-slate-100 {
+  background-color: #0f172a !important;
+}
+.bg-slate-200 {
+  background-color: #1e293b !important;
+}
+.bg-slate-900 {
+  background-color: #020617 !important;
+}
+.bg-slate-950 {
+  background-color: #020617 !important;
+}
+
+/* Bento Grid Cards & Panels */
+.bg-white:not(.printable-paper):not(.printable-paper *) {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Sidebar navigation customized dark bento style */
+.bg-slate-900:not(.printable-paper *) {
+  background-color: #070b19 !important;
+}
+
+/* Hover background styling for cards & lists */
+.hover\:bg-slate-50\/60:hover:not(.printable-paper *) {
+  background-color: rgba(30, 41, 59, 0.4) !important;
+}
+.hover\:bg-slate-100:hover:not(.printable-paper *) {
+  background-color: #1e293b !important;
+}
+.bg-slate-50\/50:not(.printable-paper *) {
+  background-color: rgba(15, 23, 42, 0.4) !important;
+}
+.bg-slate-100\/50:not(.printable-paper *) {
+  background-color: rgba(30, 41, 59, 0.4) !important;
+}
+
+/* Corners for Bento style cards (24px corner radius) */
+.rounded-xl:not(.printable-paper):not(.printable-paper *) {
+  border-radius: 24px !important;
+}
+.rounded-lg:not(.printable-paper):not(.printable-paper *) {
+  border-radius: 16px !important;
+}
+
+/* Typography elements for high contrast in dark mode */
+.text-slate-900:not(.printable-paper *) {
+  color: #f8fafc !important;
+}
+.text-slate-800:not(.printable-paper *) {
+  color: #f1f5f9 !important;
+}
+.text-slate-700:not(.printable-paper *) {
+  color: #e2e8f0 !important;
+}
+.text-slate-600:not(.printable-paper *) {
+  color: #cbd5e1 !important;
+}
+.text-slate-500:not(.printable-paper *) {
+  color: #94a3b8 !important;
+}
+.text-slate-400:not(.printable-paper *) {
+  color: #64748b !important;
+}
+
+/* Border controls */
+.border-slate-200:not(.printable-paper *) {
+  border-color: #1e293b !important;
+}
+.border-slate-100:not(.printable-paper *) {
+  border-color: #1e293b !important;
+}
+.border-slate-800:not(.printable-paper *) {
+  border-color: #1e293b !important;
+}
+.border-slate-900:not(.printable-paper *) {
+  border-color: #070b19 !important;
+}
+.divide-slate-100 > * + *:not(.printable-paper *) {
+  border-color: #1e293b !important;
+}
+.divide-slate-200 > * + *:not(.printable-paper *) {
+  border-color: #1e293b !important;
+}
+
+/* Vibrant Indigo Accent Colors (Replacements for blue-600/700) */
+.bg-blue-600:not(.printable-paper *) {
+  background-color: #4f46e5 !important; /* Indigo accent */
+  color: #ffffff !important;
+}
+.bg-blue-700:not(.printable-paper *) {
+  background-color: #4338ca !important;
+  color: #ffffff !important;
+}
+.bg-blue-800:not(.printable-paper *) {
+  background-color: #3730a3 !important;
+}
+.bg-blue-900\/40:not(.printable-paper *) {
+  background-color: rgba(79, 70, 229, 0.2) !important;
+}
+.hover\:bg-blue-700:hover:not(.printable-paper *) {
+  background-color: #4338ca !important;
+}
+.hover\:bg-blue-800:hover:not(.printable-paper *) {
+  background-color: #3730a3 !important;
+}
+.text-blue-600:not(.printable-paper *) {
+  color: #818cf8 !important;
+}
+.text-blue-700:not(.printable-paper *) {
+  color: #a5b4fc !important;
+}
+.text-blue-400:not(.printable-paper *) {
+  color: #a5b4fc !important;
+}
+.bg-blue-50:not(.printable-paper *) {
+  background-color: #1e1b4b !important;
+  color: #818cf8 !important;
+}
+
+/* Modals & Backdrop Blur */
+.fixed.inset-0.bg-slate-900\/70 {
+  background-color: rgba(2, 6, 23, 0.8) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+/* System Form Controls */
+input, select, textarea {
+  color: #f8fafc !important;
+  background-color: #020617 !important;
+  border-color: #1e293b !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #4f46e5 !important;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.3) !important;
+  outline: none !important;
+}
+input::placeholder {
+  color: #4b5563 !important;
+}
+option {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+}
+
+/* Quality Assurance & Non-Conformance Reports Status Highlights */
+.bg-red-50:not(.printable-paper *) {
+  background-color: #1c0a0f !important;
+  color: #fca5a5 !important;
+  border-color: #7f1d1d !important;
+}
+.text-red-900:not(.printable-paper *) {
+  color: #fecaca !important;
+}
+.text-red-600:not(.printable-paper *) {
+  color: #f87171 !important;
+}
+.bg-red-950\/50:not(.printable-paper *) {
+  background-color: rgba(127, 29, 29, 0.2) !important;
+}
+.border-red-500\/30:not(.printable-paper *) {
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+
+.bg-emerald-50:not(.printable-paper *) {
+  background-color: #022c22 !important;
+  color: #a7f3d0 !important;
+  border-color: #064e3b !important;
+}
+.bg-emerald-950\/50:not(.printable-paper *) {
+  background-color: rgba(6, 78, 59, 0.2) !important;
+}
+.border-emerald-500\/30:not(.printable-paper *) {
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+.text-emerald-600:not(.printable-paper *) {
+  color: #34d399 !important;
+}
+.text-emerald-700:not(.printable-paper *) {
+  color: #6ee7b7 !important;
+}
+
+.bg-amber-50:not(.printable-paper *) {
+  background-color: #2e1a05 !important;
+  color: #fde68a !important;
+  border-color: #78350f !important;
+}
+.bg-amber-500\/5:not(.printable-paper *) {
+  background-color: rgba(245, 158, 11, 0.05) !important;
+}
+.bg-amber-500\/20:not(.printable-paper *) {
+  background-color: rgba(245, 158, 11, 0.2) !important;
+}
+.border-amber-500\/10:not(.printable-paper *) {
+  border-color: rgba(245, 158, 11, 0.1) !important;
+}
+.border-amber-500\/30:not(.printable-paper *) {
+  border-color: rgba(245, 158, 11, 0.3) !important;
+}
+.text-amber-400:not(.printable-paper *) {
+  color: #fbbf24 !important;
+}
+.text-amber-500:not(.printable-paper *) {
+  color: #fbbf24 !important;
+}
+.text-amber-600:not(.printable-paper *) {
+  color: #f59e0b !important;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617 !important;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b !important;
+  border-radius: 4px !important;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155 !important;
+}
+
+/* Animations helper */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
